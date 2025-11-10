@@ -1,0 +1,7 @@
+{
+  "name": "Final 1  AI-Powered Career Discovery",
+  "description": "An AI-powered EdTech platform that helps students discover their passion, develop skills, and turn them into fulfilling careers. This multi-page responsive web app features a dark theme with neon orange highlights, smooth animations, and detailed pages for each of its core AI features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
